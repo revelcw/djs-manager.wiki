@@ -58,13 +58,21 @@ To get your bot token, stay on the "Bot" page and click on "Reset Token" and gra
 
 Copy this value and paste it after `TOKEN=` in the `.env`, again without spaces.
 
-### Getting your client ID.
+### Getting your Client ID.
 
 To find your client ID, go to the General tab of the OAuth page and copy the "Client ID" value.
 
 <img width="607" alt="image" src="https://user-images.githubusercontent.com/29359616/209478393-ee417428-442d-424b-b801-7843d8c88039.png">
 
 Paste this after the `CLIENT_ID=` field in the `.env`.
+
+### Creating an Invite Link
+
+In order to actually invite your bot to your testing server, you have to make an invite link. To get to the generator, click on "OAuth", then "URL Generator". For scopes, select only `bot` and `applications.commands`
+
+<img width="920" alt="image" src="https://user-images.githubusercontent.com/29359616/209478576-a9300111-9792-4a30-8339-b7595c44bb69.png">
+
+For permissions, select the permissions that you think your bot needs. I always chose "Administrator" when testing just to avoid issues with missing permissions, but eventually when releasing your bot, figure out what permissions your bot needs to function and select those when sharing your invite link. Once you've selected the scopes and permissions, to actually invite your bot to the server copy the link from the bottom of the page and paste it into a new browser page. Select the testing server you want to invite the bot to (probably the same one you copied the guild id from), click "Continue", and make sure the permissions look good. Then click "Authorize".
 
 ## Running your Bot
 
