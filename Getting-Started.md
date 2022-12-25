@@ -36,7 +36,11 @@ CLIENT_ID=  // The client ID of the bot.
 GUILD_ID=   // The guild ID of the server you're testing commands in.
 ```
 
-To fill in the `GUILD_ID`, 
+To fill in the `GUILD_ID`, you must have [developer mode](https://www.howtogeek.com/714348/how-to-enable-or-disable-developer-mode-on-discord/) enabled. Create or find a server (called a guild in coding lingo 😉) that you own for testing. Right-click on the server in the sidebar and click on copy ID
+
+<img width="180" alt="image" src="https://user-images.githubusercontent.com/29359616/209478184-677f50cd-6e78-4490-839d-3a9cd73f353c.png">
+
+Paste this in after `GUILD_ID=`. Make sure there aren't any spaces in the file. To fill in the other two values, read the next part about creating a bot.
 
 ## Creating a Bot
 
@@ -48,10 +52,19 @@ In order to create an actual bot, click on "Bot" in the sidebar, then click on "
 
 ### Getting your Bot Token
 
-To get your bot token, click on "Reset Token" and grab the new token. Note that once you close the page, you cannot get the token back 
+To get your bot token, stay on the "Bot" page and click on "Reset Token" and grab the new token. Note that once you close the page, you cannot get the token back unless you regenerate a new one.
+
 <img width="761" alt="image" src="https://user-images.githubusercontent.com/29359616/209478089-659194d9-dc2b-4242-a315-0b7286bbb27e.png">
 
+Copy this value and paste it after `TOKEN=` in the `.env`, again without spaces.
 
+### Getting your client ID.
+
+To find your client ID, go to the General tab of the OAuth page and copy the "Client ID" value.
+
+<img width="607" alt="image" src="https://user-images.githubusercontent.com/29359616/209478393-ee417428-442d-424b-b801-7843d8c88039.png">
+
+Paste this after the `CLIENT_ID=` field in the `.env`.
 
 ## Running your Bot
 
