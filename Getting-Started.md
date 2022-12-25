@@ -7,6 +7,7 @@ Here you have two options. If you like working with [Git](https://git-scm.com/),
 > NOTE: I do assume you know the basics of Git, so this section is mainly how to fork the template to your own repo, not an in-depth tutorial on Git.
 
 If you would like to use Git with this project, start by creating a fork of this template. Head to the main page, click the "Use this template" button, then click "Create a new repository"
+
 <img width="214" alt="image" src="https://user-images.githubusercontent.com/29359616/209474833-8b68771b-d8b4-44f3-9749-55d5944d42cf.png">
 
 Give your new repository a name, and click "Create repository from template"
