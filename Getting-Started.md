@@ -76,4 +76,4 @@ For permissions, select the permissions that you think your bot needs. I always 
 
 ## Running your Bot
 
-Make sure you have [NPM](https://www.npmjs.com/) and [Node](https://nodejs.org/en/) installed. Navigate to the folder in a terminal. You can use VSCode's terminal to make this easier. Install necessary packages, like discord.js by running `npm i` in the terminal.
+Make sure you have [NPM](https://www.npmjs.com/) and [Node](https://nodejs.org/en/) installed. Navigate to the folder in a terminal. You can use VSCode's terminal to make this easier. Install necessary packages, like discord.js by running `npm i` in the terminal. Once it's done installing, type `npm start`. If all goes well, your bot should appear online and respond to the example commands!
