@@ -1,0 +1,30 @@
+## Download code
+
+Here you have two options. If you like working with [Git](https://git-scm.com/), you can go below to [Using Git](#using-git). If you would rather just download the code as a .zip without any version control, you can skip to [Downloading a Zip](#download-a-zip).
+
+### Using Git
+
+> NOTE: I do assume you know the basics of Git, so this section is mainly how to fork the template to your own repo, not an in-depth tutorial on Git.
+
+If you would like to use Git with this project, start by creating a fork of this template. Head to the main page, click the "Use this template" button, then click "Create a new repository"
+<img width="214" alt="image" src="https://user-images.githubusercontent.com/29359616/209474833-8b68771b-d8b4-44f3-9749-55d5944d42cf.png">
+
+Give your new repository a name, and click "Create repository from template"
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/29359616/209474859-e0f82a29-eafb-4298-9a40-4cde26605a1e.png">
+
+Now go to your newly created repo and click the code button.
+
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/29359616/209474900-fb86f945-ff05-4c15-b638-1bdd983b079e.png">
+
+Copy the HTTPS link and then you can use it however you would like. You can use the git cli to [clone the repo](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) (Scroll down to cloning section) and make commits in VSCode, or use an app like [Git Tower](https://www.git-tower.com/) to do it all for you.
+
+### Download a Zip
+
+<img width="375" alt="image" src="https://user-images.githubusercontent.com/29359616/209475526-5c973ece-8994-4e5c-9da2-ade63c79cee3.png">
+
+To just download a .zip, go to the main page of this template and hit the code button. Click on the "Download Zip" button. Save this zip file to a Documents or Project folder you have. Unzip it with something like [7 Zip](https://www.7-zip.org/) (Win) or double click it on mac. Now you should have the code ready!
+
+## Download Project to Machine
+
+## Running your Bot
